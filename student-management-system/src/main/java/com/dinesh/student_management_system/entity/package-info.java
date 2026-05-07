@@ -1,0 +1,1 @@
+package com.dinesh.student_management_system.entity;
